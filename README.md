@@ -27,6 +27,10 @@ I like taking things apart and putting them back together — usually on a Linux
 
 > "It works on my machine" — and my machine runs Fedora GNOME.
 
+<p align="center">
+  <img src="img/sprout.gif" width="190" alt="Cute animated sprout with a butterfly and falling petals" />
+</p>
+
 ---
 
 ## 🛠️ My toolbox
