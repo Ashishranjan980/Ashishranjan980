@@ -6,8 +6,6 @@
 
 
 
-[![Typing text](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=580&lines=Linux+%2F+GNOME+tinkerer;Building+little+tools+for+the+desktop;Open+source+and+curious)](https://github.com/Ashishranjan980)
-
 <br />
 
 ![GNOME](https://img.shields.io/badge/GNOME-Shell-2c7ce6?style=for-the-badge&logo=gnome&logoColor=white)
