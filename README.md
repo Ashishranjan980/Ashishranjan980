@@ -4,9 +4,7 @@
 
 <br />
 
-<img src="https://avatars.githubusercontent.com/u/245592987?v=4&s=200" width="130" alt="Ashishranjan avatar" />
 
-# Ashishranjan 👋
 
 [![Typing text](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=580&lines=Linux+%2F+GNOME+tinkerer;Building+little+tools+for+the+desktop;Open+source+and+curious)](https://github.com/Ashishranjan980)
 
